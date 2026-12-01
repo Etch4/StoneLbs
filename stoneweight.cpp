@@ -25,6 +25,7 @@ void Weight::Conv2Pounds(int st, int lbs) {
 void Weight::showCombi() const {
     if (m_stones == 0)
         cout << endl <<  "Pounds: " << m_pounds << endl;
-    else cout << endl << "Stones: " << m_stones << endl << "Pounds: " << m_pounds << endl;
+    else
+        cout << endl << "Stones: " << m_stones << endl << "Pounds: " << m_pounds << endl;
 }
 
