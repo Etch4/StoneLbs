@@ -1,5 +1,6 @@
 #include "stoneweight.h"
 #include <iostream>
+using namespace std;
 
 int main() {
     Weight w;
