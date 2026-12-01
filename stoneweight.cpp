@@ -1,12 +1,29 @@
 #include "stoneweight.h"
 #include <iostream>
+#include <limits>
 using namespace std;
 
 void Weight::getCombi(void) {
     cout << "Pls Enter Stones : ";
-    cin >> m_stones;
+    while ( !(cin >> m_stones) )
+    {
+        cout << " incorrect input for stones." << endl;
+        cin.clear();
+        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        cout << "Pls Enter Stones : ";
+    }
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        
     cout << "Pls Enter Pounds : ";
-    cin >> m_pounds;
+    while ( !(cin >> m_pounds) )
+    {
+        cout << " incorrect input for pounds." << endl;
+        cin.clear();
+        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        cout << "Pls Enter Pounds : ";
+    }
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+
     if ( m_stones == 0 ) Conv2Stones(m_pounds);
     else Conv2Pounds(m_stones, m_pounds);
 }
