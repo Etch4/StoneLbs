@@ -6,6 +6,7 @@ int main() {
     Weight w;
 
     w.getCombi();
+    w.convChoice();
     w.showCombi();
     return 0;
 }

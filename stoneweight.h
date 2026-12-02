@@ -14,9 +14,10 @@ public:
     
     // Member functions for input and output
     void getCombi();
+    void convChoice();
+    void conv2Stones(int lbs);
+    void conv2Pounds(int stones, int pounds);
     void showCombi() const;    
-    void Conv2Stones(int lbs);
-    void Conv2Pounds(int stones, int pounds);
 };
 #endif // STONEWEIGHT_H
 
