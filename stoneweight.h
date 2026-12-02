@@ -9,10 +9,8 @@ private:
 public:
 // Default constructor
     Weight() = default;
-    explicit Weight(int total);
-    Weight(int stones, int pounds);
     
-    // Member functions for input and output
+// Member functions for input and output
     void getCombi();
     void convChoice();
     void conv2Stones(int lbs);
